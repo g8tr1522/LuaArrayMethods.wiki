@@ -1,11 +1,11 @@
 This is the main page to navigate through the documentation wiki.
 
 Contents: 
-- lam : what the `lam` module contains, and how to use it
-- make : functions which create VLAs with `lam.make`
+- [lam](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-lam) : what the `lam` module contains, and how to use it
+- [make](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-make) : functions which create VLAs with `lam.make`
 	- idx
 	- idx_reverse
 	- idx_shuffled
 	- range
-- methods : any functions which work on both VLAs _and_ lamarrays
+- [basic methods](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-basic-methods) : any functions which work on both VLAs _and_ lamarrays
 - lamarray methods : functions and metamethods that work only for lamarrays

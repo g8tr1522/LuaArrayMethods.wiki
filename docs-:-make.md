@@ -8,7 +8,7 @@ Example use:
 
 # Functions
 
-	- `idx()`
-	- `idx_reverse()`
-	- `idx_shuffled()`
-	- `range(start, stop, step)`
+- `idx(stop)` : returns `{1, 2, ... stop}`
+- `idx_reverse(stop)` : returns `{stop, stop-1, ... 2, 1}`
+- `idx_shuffled(stop)` : returns the above, but a shuffled version.
+- `range(start, [stop], [step], [center])` : returns a range

@@ -1,3 +1,3 @@
-#**The `lam` module**
+# **The `lam` module**
 
 

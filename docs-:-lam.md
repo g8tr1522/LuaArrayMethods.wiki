@@ -1,0 +1,1 @@
+main page to the lam module

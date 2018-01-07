@@ -1,1 +1,0 @@
-This is the main page to navigate through the documentation wiki.

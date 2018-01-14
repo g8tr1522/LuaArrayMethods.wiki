@@ -32,11 +32,11 @@ Methods are split into four categories:
 - `vals2bools(t)` -- converts `1` and `0` to `true` and `false` respectively
 
 ### Selectors
-- `average(t)` -- returns the mean of all numerical elements in `t`
 - `compare(a,b)` -- returns `true` if `a` and `b` have identical elements at every index
+- `mean(t)` -- returns the mean (of all numerical elements in `t`) and the amount of all numerical elements
 - `sample(t, [amount])` -- returns a random element (or a table of `amount` random elements) from `t`
 - `sample_(t, [amount])` -- like `sample`, but will always return a table of unique values
-- `sum(t)` -- returns the sum of all numerical elements in `t`
+- `sum(t)` -- returns the sum (of all numerical elements in `t`) and the amount of all numerical elements
 - `weighted(t, weights)` -- returns a random single element with larger weights corresponding to higher likelihoods
 
 ### Manipulators

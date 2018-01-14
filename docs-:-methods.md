@@ -15,7 +15,7 @@ Methods are split into four categories:
 	- they may also return multiple arrays
 - lamarray object methods : functions which work only on lamarrays
 
-# **Reference*
+# **Reference**
 
 ### Transformers
 - `add(t, val)` -- adds `val` to every element in array

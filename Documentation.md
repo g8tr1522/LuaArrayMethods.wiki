@@ -1,4 +1,6 @@
-This is the main page to navigate through the documentation wiki.
+This contains explanations to any functions in `lam`. 
+
+For now, functions only have brief explanations on [this](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-methods) page. I will add dedicated pages of explanations eventually.
 
 Contents: 
 - [lam](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-lam) : what the `lam` module contains, and how to use it

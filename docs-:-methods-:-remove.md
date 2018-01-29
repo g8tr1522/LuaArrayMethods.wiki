@@ -1,0 +1,1 @@
+See the comments from the file [remove.lua](https://github.com/g8tr1522/LuaArrayMethods/blob/master/src/basic_methods/manipulators/remove.lua)

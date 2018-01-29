@@ -43,7 +43,7 @@ Methods are split into four categories:
 - `concat(a,b)` -- returns a new array that has all elements in a, followed by all elements in b
 - `copy(t)` -- returns a copy of (and not a reference to) `t`
 - `insert(t, element, [index])` -- works like the vanilla `table.insert`
-- [`remove(t, [arg], [arg2])`](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-methods-:-remove) -- does **not** work like the vanilla `table.insert` (See the comments from the file [remove.lua](https://github.com/g8tr1522/LuaArrayMethods/blob/master/src/basic_methods/manipulators/remove.lua))
+- `[remove](https://github.com/g8tr1522/LuaArrayMethods/wiki/docs-:-methods-:-remove)(t, [arg], [arg2])` -- does **not** work like the vanilla `table.insert` (See the comments from the file [remove.lua](https://github.com/g8tr1522/LuaArrayMethods/blob/master/src/basic_methods/manipulators/remove.lua))
 - `split(t, index)` -- returns two tables : {`t[1]`...`t[index-1]`} and {`t[index]`...`t[#t]`}
 
 ### lamarray object methods
